@@ -91,7 +91,11 @@ src/
   state/useGame.ts      game actions, saving and loading
   components/           tuğ banners, hero portraits, world map, era panel, tribe and path selection
   tabs/                 Oba, Hunt & Herds, Conquest, Siege, Banners
+tests/                  engine tests (economy, healing, steel, costs, counters, battles)
 ```
+
+`npm test` runs the engine tests with Node's built-in test runner (Node 22, no extra packages); CI runs them and
+the production build on every push.
 
 Built with React, TypeScript, Tailwind CSS and Vite; ready to be packaged for Android and iOS with Capacitor.
 
