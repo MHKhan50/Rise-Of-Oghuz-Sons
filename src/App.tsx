@@ -52,8 +52,8 @@ function Game() {
   const path = currentPath(state);
   const era = currentEra(state);
   return (
-    <div className="min-h-full bg-stone-950 pb-20 text-stone-100 sm:pb-4">
-      <header className="sticky top-0 z-10 border-b border-stone-800 bg-stone-950/95 px-3 py-2 backdrop-blur">
+    <div className="min-h-full bg-stone-950 pb-[calc(5rem+env(safe-area-inset-bottom))] text-stone-100 md:pb-4">
+      <header className="sticky top-0 z-10 border-b border-stone-800 bg-stone-950/95 px-3 py-2 pt-[max(0.5rem,env(safe-area-inset-top))] backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-2">
           <TamgaFlag tribe={tribe} size={28} />
           <div className="me-auto leading-tight">
@@ -94,13 +94,14 @@ function Game() {
         {tab === "bayrak" && <CodexTab state={state} act={act} />}
       </main>
 
-      <nav className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 border-t border-stone-800 bg-stone-950 md:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 border-t border-stone-800 bg-stone-950 pb-[env(safe-area-inset-bottom)] md:hidden">
         {TABS.map((x) => (
           <button
             type="button"
             key={x.id}
             onClick={() => setTab(x.id)}
-            className={`flex flex-col items-center py-2 text-[11px] ${tab === x.id ? "text-kayi-gold" : "text-stone-400"}`}
+            aria-current={tab === x.id ? "page" : undefined}
+            className={`flex min-h-14 flex-col items-center justify-center gap-0.5 py-2 text-[11px] ${tab === x.id ? "text-kayi-gold" : "text-stone-400"}`}
           >
             {x.icon}
             {t(x.key)}
