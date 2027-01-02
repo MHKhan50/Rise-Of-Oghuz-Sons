@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- The game's own emblem: a steppe tuğ banner with its Kayı mark, on Kayı blue. -->
+  <rect width="512" height="512" rx="96" fill="#1f4e9c"/>
+  <line x1="118" y1="88" x2="118" y2="440" stroke="#e3a800" stroke-width="18" stroke-linecap="round"/>
+  <path d="M118 44 L136 92 L118 110 L100 92 Z" fill="#e3a800"/>
+  <path d="M128 128 L420 128 L362 224 L420 320 L128 320 Z" fill="#c8102e" stroke="#e3a800" stroke-width="10" stroke-linejoin="round"/>
+  <g transform="translate(262 224) scale(5.2)">
+    <path d="M-9 -12 L-9 12 M9 -12 L9 12 M-9 -1 Q0 -14 9 -1 M0 -7 L0 12" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

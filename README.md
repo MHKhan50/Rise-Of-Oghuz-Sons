@@ -28,8 +28,19 @@ Malkoçoğulları and Turahanoğulları.
 ```bash
 npm install
 npm run dev      # development server
-npm run build    # type-check and production build into dist/
+npm run build    # type-check and production build into dist/ (GitHub Pages)
+npm run build:app  # the same for the Android app (relative paths)
 ```
+
+### On a phone
+
+- **Android app:** every push to `main` builds an APK with Capacitor (*Actions → Android app → Artifacts →
+  rise-of-oghuz-sons-apk*). Unzip it and open `app-debug.apk` on the phone (allow installing from this source once).
+  To build it yourself: `npm install`, then `npm run android` opens the project in Android Studio.
+- **Install from the browser (Android and iPhone):** open the online game, then *Add to Home Screen*. It opens full
+  screen like an app and keeps working offline after the first visit.
+
+The phone layout has a bottom tab bar with large touch targets and leaves room for the notch and the home bar.
 
 Progress is saved in the browser. Food, wood, stone and iron keep accumulating while the game is closed, for up to
 eight hours.
