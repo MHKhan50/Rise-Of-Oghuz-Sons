@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["src/**", "public/**", "index.html", "package.json", "vite.config.ts", "capacitor.config.json", "assets/**", ".github/workflows/android.yml"]
+    paths: &app ["src/**", "public/**", "index.html", "package.json", "vite.config.ts", "capacitor.config.json", "assets/**", ".github/workflows/android.yml"]
+  pull_request:
+    paths: *app
 
 jobs:
   apk:
